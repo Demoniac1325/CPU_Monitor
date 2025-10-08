@@ -1,0 +1,45 @@
+cat > .gitignore << 'EOF'
+# Build artifacts
+**/build/
+**/CMakeFiles/
+**/CMakeCache.txt
+**/cmake_install.cmake
+**/Makefile
+**/*.o
+**/*.obj
+**/*.dll
+**/*.so
+**/*.dylib
+**/*.a
+**/*.lib
+**/*.exe
+
+# Qt / qmake / moc
+**/moc_*.cpp
+**/ui_*.h
+**/qrc_*.cpp
+**/*.qm
+**/*.qrc.dep
+
+# Coverage & test outputs
+**/*.gcno
+**/*.gcda
+**/*.gcov
+**/coverage.info
+**/out_cov/
+**/out_cov_server/
+**/raw.info
+**/server.info
+**/build_*/*
+
+# Editor/OS
+.DS_Store
+*.swp
+.idea/
+.vscode/
+
+# Archives / temp
+*.zip
+*.tar.gz
+*.log
+EOF
